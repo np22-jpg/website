@@ -11,7 +11,7 @@ COPY ./ ./
 RUN pnpm build
 
 
-FROM quay.io/sclorg/nginx-122-micro-c9s@sha256:bcc2446cd4a6e952d791bcdb37401bfbcff305149a090ea3089d7507686cc017 AS release
+FROM quay.io/sclorg/nginx-122-micro-c9s@sha256:c888ea54203053ff91a8763c5a074b659158245c0f4f97ed8fb5cb87a5531974 AS release
 
 COPY --from=build --chown=nginx /app/dist /tmp/src
 

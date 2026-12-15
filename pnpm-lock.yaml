@@ -10,16 +10,16 @@ importers:
     dependencies:
       '@astrojs/sitemap':
         specifier: ^3.4.0
-        version: 3.7.7
+        version: 3.7.8
       '@astrojs/tailwind':
         specifier: ^6.0.2
-        version: 6.0.2(astro@5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(tailwindcss@3.4.19(yaml@2.9.1))
+        version: 6.0.2(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(tailwindcss@3.4.19(yaml@2.9.1))
       astro:
         specifier: ^5.8.1
-        version: 5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
+        version: 5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
       astro-compress:
         specifier: ^2.3.8
-        version: 2.4.4(@types/node@26.6.11)(jiti@1.21.7)(rollup@4.70.0)(typescript@5.9.3)(yaml@2.9.1)
+        version: 2.4.4(@types/node@26.6.12)(jiti@1.21.7)(rollup@4.70.0)(typescript@5.9.3)(yaml@2.9.1)
       astro-robots-txt:
         specifier: ^1.0.0
         version: 1.0.0
@@ -28,7 +28,7 @@ importers:
         version: 0.8.4(prettier@3.10.2)(typescript@5.9.3)
       sharp:
         specifier: ^0.35.0
-        version: 0.35.6(@types/node@26.6.11)
+        version: 0.35.6(@types/node@26.6.12)
       tailwindcss:
         specifier: ^3.4.17
         version: 3.4.19(yaml@2.9.1)
@@ -74,8 +74,8 @@ packages:
     resolution: {integrity: sha512-q8VwfU/fDZNoDOf+r7jUnMC2//H2l0TuQ6FkGJL8vD8nw/q5KiL3DS1KKBI3QhI9UQhpJ5dc7AtqfbXWuOgLCQ==}
     engines: {node: 18.20.8 || ^20.3.0 || >=22.0.0}
 
-  '@astrojs/sitemap@3.7.7':
-    resolution: {integrity: sha512-77P0VjOBTMG1wi0IfpauhoC6R05EBgPtST6V/5SBeml+UrZyn1Lip49exxIvmKSGtA+YNkmipjsezdb46fdpfQ==}
+  '@astrojs/sitemap@3.7.8':
+    resolution: {integrity: sha512-lr8eMIai3zuuLKhDMFsiCyw7TzE4yZnoVD75Y8rXRCADeRepu+vVYFHCjFWLy0W2CYHoGALjgHHANCme/9QU0A==}
 
   '@astrojs/tailwind@6.0.2':
     resolution: {integrity: sha512-j3mhLNeugZq6A8dMNXVarUa8K6X9AW+QHU9u3lKNrPLMHhOQ0S7VeWhHwEeJFpEK1BTKEUY1U78VQv2gN6hNGg==}
@@ -965,6 +965,9 @@ packages:
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/sax@1.2.7':
     resolution: {integrity: sha512-rO73L89PJxeYM3s3pPPjiPgVVcymqU490g0YO5n5By0k2Erzj6tay/4lr1CHAAU4JyOWd1rpQ8bCf6cZfHU96A==}
@@ -2700,14 +2703,14 @@ snapshots:
     dependencies:
       prismjs: 1.30.0
 
-  '@astrojs/sitemap@3.7.7':
+  '@astrojs/sitemap@3.7.8':
     dependencies:
       sitemap: 10.0.0
       zod: 4.6.7
 
-  '@astrojs/tailwind@6.0.2(astro@5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(tailwindcss@3.4.19(yaml@2.9.1))':
+  '@astrojs/tailwind@6.0.2(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(tailwindcss@3.4.19(yaml@2.9.1))':
     dependencies:
-      astro: 5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
+      astro: 5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
       autoprefixer: 10.7.1(postcss@8.5.34)
       postcss: 8.5.34
       postcss-load-config: 4.0.2(postcss@8.5.34)
@@ -3340,9 +3343,13 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
+  '@types/node@26.6.12':
+    dependencies:
+      undici-types: 8.9.0
+
   '@types/sax@1.2.7':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@types/unist@3.0.3': {}
 
@@ -3451,12 +3458,12 @@ snapshots:
 
   array-iterate@2.0.1: {}
 
-  astro-compress@2.4.4(@types/node@26.6.11)(jiti@1.21.7)(rollup@4.70.0)(typescript@5.9.3)(yaml@2.9.1):
+  astro-compress@2.4.4(@types/node@26.6.12)(jiti@1.21.7)(rollup@4.70.0)(typescript@5.9.3)(yaml@2.9.1):
     dependencies:
       '@playform/pipe': 0.1.7
       '@types/csso': 5.0.5
       '@types/html-minifier-terser': 7.0.2
-      astro: 5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
+      astro: 5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
       commander: 15.1.0
       csso: 5.0.5
       deepmerge-ts: 8.0.2
@@ -3464,7 +3471,7 @@ snapshots:
       html-minifier-terser: 7.2.0
       kleur: 4.1.5
       lightningcss: 1.33.0
-      sharp: 0.35.6(@types/node@26.6.11)
+      sharp: 0.35.6(@types/node@26.6.12)
       svgo: 4.1.0
       terser: 5.51.4
     transitivePeerDependencies:
@@ -3513,7 +3520,7 @@ snapshots:
       - prettier-plugin-astro
       - typescript
 
-  astro@5.18.2(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1):
+  astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@4.70.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1):
     dependencies:
       '@astrojs/compiler': 2.13.1
       '@astrojs/internal-helpers': 0.7.6
@@ -3570,8 +3577,8 @@ snapshots:
       unist-util-visit: 5.2.0
       unstorage: 1.17.6
       vfile: 6.0.3
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)
-      vitefu: 1.1.4(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1))
+      vite: 6.4.6(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)
+      vitefu: 1.1.4(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1))
       xxhash-wasm: 1.1.0
       yargs-parser: 21.1.1
       yocto-spinner: 0.2.3
@@ -4908,7 +4915,7 @@ snapshots:
       '@img/sharp-win32-x64': 0.34.5
     optional: true
 
-  sharp@0.35.6(@types/node@26.6.11):
+  sharp@0.35.6(@types/node@26.6.12):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -4939,7 +4946,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.6
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   shiki@3.23.0:
     dependencies:
@@ -4956,7 +4963,7 @@ snapshots:
 
   sitemap@10.0.0:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/sax': 1.2.7
       sax: 1.6.1
 
@@ -5199,7 +5206,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite@6.4.6(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1):
+  vite@6.4.6(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
@@ -5208,16 +5215,16 @@ snapshots:
       rollup: 4.70.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 1.21.7
       lightningcss: 1.33.0
       terser: 5.51.4
       yaml: 2.9.1
 
-  vitefu@1.1.4(vite@6.4.6(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)):
+  vitefu@1.1.4(vite@6.4.6(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 6.4.6(@types/node@26.6.11)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)
+      vite: 6.4.6(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(terser@5.51.4)(yaml@2.9.1)
 
   volar-service-css@0.0.71(@volar/language-service@2.4.33(typescript@5.9.3)):
     dependencies:
